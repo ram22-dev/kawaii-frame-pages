@@ -112,8 +112,8 @@
   </style>
   <script>
     function switchLang(lang) {
-      document.querySelectorAll('.lang-ja').forEach(el => el.style.display = lang === 'ja' ? '' : 'none');
-      document.querySelectorAll('.lang-en').forEach(el => el.style.display = lang === 'en' ? '' : 'none');
+      document.querySelectorAll('.lang-ja').forEach(el => el.style.display = lang === 'ja' ? 'block' : 'none');
+      document.querySelectorAll('.lang-en').forEach(el => el.style.display = lang === 'en' ? 'block' : 'none');
       document.querySelectorAll('.lang-toggle a').forEach(a => a.classList.remove('active'));
       document.querySelector('.lang-toggle a[data-lang="' + lang + '"]').classList.add('active');
     }
